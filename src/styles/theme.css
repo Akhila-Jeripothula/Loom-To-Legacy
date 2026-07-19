@@ -1,0 +1,19 @@
+:root {
+  /* Brand Colors */
+  --brand-background: #0b0b0b;
+  --brand-surface: #171717;
+  --brand-primary: #7a1f1f;
+  --brand-gold: #d4af37;
+  --brand-text: #f8f5ef;
+  --brand-muted: #a1a1aa;
+
+  /* Fonts */
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+  /* Radius */
+  --radius-card: 16px;
+}
